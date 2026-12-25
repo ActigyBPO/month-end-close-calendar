@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite this release and the original data sources listed in the README.
+title: Actigy BPO Month-end close calendar
+type: software
+authors:
+- name: Actigy BPO
+  website: https://actigy.com/
+version: 1.0.0
+date-released: '2026-12-25'
+repository-code: https://github.com/ActigyBPO/month-end-close-calendar
+url: https://actigy.com/resources/month-end-close-calendar-us-england-wales/
+abstract: Actigy BPO business day calculator for US and England and Wales finance teams. Compare local and shared close dates
+  for all 12 working months of 2027, adjust holidays and export the schedule.
+keywords:
+- accounting
+- financial-reporting
+- business-days
+- calendar
+- dataset
