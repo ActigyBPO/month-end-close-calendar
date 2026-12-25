@@ -1,0 +1,13 @@
+working_month,period_closed,us_day5,england_wales_day5,shared_day3,shared_day5,shared_day7,weekdays_only_day5,day5_shift_calendar_days,shared_open_days,us_closures,england_wales_closures,us_source,ew_source
+2027-01,2026-12,2027-01-08,2027-01-08,2027-01-06,2027-01-08,2027-01-12,2027-01-07,1,19,2027-01-01|2027-01-18,2027-01-01,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-02,2027-01,2027-02-05,2027-02-05,2027-02-03,2027-02-05,2027-02-09,2027-02-05,0,19,2027-02-15,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-03,2027-02,2027-03-05,2027-03-05,2027-03-03,2027-03-05,2027-03-09,2027-03-05,0,21,,2027-03-26|2027-03-29,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-04,2027-03,2027-04-07,2027-04-07,2027-04-05,2027-04-07,2027-04-09,2027-04-07,0,22,,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-05,2027-04,2027-05-07,2027-05-10,2027-05-06,2027-05-10,2027-05-12,2027-05-07,3,19,2027-05-31,2027-05-03|2027-05-31,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-06,2027-05,2027-06-07,2027-06-07,2027-06-03,2027-06-07,2027-06-09,2027-06-07,0,21,2027-06-18,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-07,2027-06,2027-07-08,2027-07-07,2027-07-06,2027-07-08,2027-07-12,2027-07-07,1,21,2027-07-05,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-08,2027-07,2027-08-06,2027-08-06,2027-08-04,2027-08-06,2027-08-10,2027-08-06,0,21,,2027-08-30,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-09,2027-08,2027-09-08,2027-09-07,2027-09-03,2027-09-08,2027-09-10,2027-09-07,1,21,2027-09-06,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-10,2027-09,2027-10-07,2027-10-07,2027-10-05,2027-10-07,2027-10-12,2027-10-07,0,20,2027-10-11,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-11,2027-10,2027-11-05,2027-11-05,2027-11-03,2027-11-05,2027-11-09,2027-11-05,0,20,2027-11-11|2027-11-25,,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
+2027-12,2027-11,2027-12-07,2027-12-07,2027-12-03,2027-12-07,2027-12-09,2027-12-07,0,19,2027-12-24|2027-12-31,2027-12-27|2027-12-28,https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/,https://www.gov.uk/bank-holidays
